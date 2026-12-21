@@ -1,0 +1,35 @@
+[
+  {
+    "id": "fcd5ce55-77dc-438a-8444-76af6ce65ae0",
+    "title": "Review project roadmap & weekly milestones",
+    "description": "Prioritize deliverables and align on timeline for the upcoming sprint.",
+    "completed": false,
+    "priority": "high",
+    "category": "Work",
+    "dueDate": "2026-12-11",
+    "createdAt": "2026-12-10T09:11:04.095Z",
+    "updatedAt": "2026-12-10T09:11:04.095Z"
+  },
+  {
+    "id": "c2cae2f5-7e2c-4bf2-8376-cdaaf0ddc3f0",
+    "title": "Pick up groceries for the week",
+    "description": "Fresh vegetables, coffee beans, oats, and olive oil.",
+    "completed": false,
+    "priority": "medium",
+    "category": "Shopping",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-10T09:11:04.095Z",
+    "updatedAt": "2026-12-10T09:11:04.095Z"
+  },
+  {
+    "id": "ee0a98ff-a109-4834-a29c-f73fc4535a42",
+    "title": "Morning 30-minute run & stretch",
+    "description": "Keep up the daily movement streak.",
+    "completed": true,
+    "priority": "low",
+    "category": "Health",
+    "dueDate": null,
+    "createdAt": "2026-12-10T09:11:04.095Z",
+    "updatedAt": "2026-12-10T09:11:04.095Z"
+  }
+]
